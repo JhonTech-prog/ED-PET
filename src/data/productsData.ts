@@ -1,0 +1,71 @@
+import { ProductItem } from '../types';
+
+export const PRODUCTS_CATALOG: ProductItem[] = [
+  {
+    id: 'racao-premier-adulto',
+    name: 'Ração Premier Formula Cães Adultos Porte Médio 15kg',
+    category: 'racao',
+    price: 239.90,
+    description: 'Ração Super Premium com nutrientes selecionados, pelagem bonita e digestão saudável.',
+    badge: 'Mais Vendida',
+    inStock: true,
+  },
+  {
+    id: 'racao-royal-canin-filhote',
+    name: 'Ração Royal Canin Mini Puppy 2.5kg',
+    category: 'racao',
+    price: 149.90,
+    description: 'Nutrição específica para filhotes de pequeno porte até 10 meses.',
+    badge: 'Super Premium',
+    inStock: true,
+  },
+  {
+    id: 'simparic-10-20kg',
+    name: 'Simparic 20mg para Cães de 10.1 a 20kg (1 comprimido)',
+    category: 'medicamento',
+    price: 98.00,
+    description: 'Proteção eficaz contra carrapatos, pulgas e sarnas por 35 dias.',
+    badge: 'Farmácia Ed Pet',
+    inStock: true,
+  },
+  {
+    id: 'bravecto-10-20kg',
+    name: 'Bravecto Cães 10 a 20kg Comprimido Mastigável',
+    category: 'medicamento',
+    price: 245.00,
+    description: 'Proteção contínua contra pulgas e carrapatos por 12 semanas (3 meses).',
+    inStock: true,
+  },
+  {
+    id: 'shampoo-dermatologico-clorexyderm',
+    name: 'Shampoo Antisséptico Clorexyderm 300ml',
+    category: 'higiene',
+    price: 89.90,
+    description: 'Indicado para tratamento dermatológico de fungos e bactérias em cães e gatos.',
+    inStock: true,
+  },
+  {
+    id: 'coleira-antipulgas-seresto',
+    name: 'Coleira Seresto para Cães até 8kg',
+    category: 'acessorio',
+    price: 259.00,
+    description: 'Proteção até 8 meses contra pulgas, carrapatos e leishmaniose.',
+    inStock: true,
+  },
+  {
+    id: 'vermifugo-drontal-plus',
+    name: 'Vermífugo Drontal Plus para Cães 10kg (4 comprimidos)',
+    category: 'medicamento',
+    price: 74.90,
+    description: 'Elimina vermes chatos e redondos, incluindo giárdia em cães.',
+    inStock: true,
+  },
+  {
+    id: 'tapete-higienico-super-seco',
+    name: 'Tapete Higiênico Chalesco 80x60cm (30 unidades)',
+    category: 'higiene',
+    price: 84.90,
+    description: 'Alta absorção sem vazamentos, ideal para apartamentos.',
+    inStock: true,
+  }
+];

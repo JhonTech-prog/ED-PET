@@ -1,0 +1,6 @@
+{
+  "name": "Ed Pet - Hospital Veterinário e Petshop",
+  "description": "Sistema de agendamento de consultas, banho e tosa e serviços para o Ed Pet em Campina Grande - PB com envio automático por WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
